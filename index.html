@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portifólio Meiryellen</title>
+
+    <link rel="icon" href="./img/icon.png" type="icon" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="main-header">
+      <div class="container header-content">
+        <a href="#home" class="logo">
+          <img
+            src="./img/persona.png"
+            alt="Logo do portfólio"
+            class="logo-img"
+          />
+        </a>
+
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#home"> Sobre Mim </a></li>
+            <li><a href="#sobre"> Projetos </a></li>
+            <li><a href="#formacao"> Formação </a></li>
+            <li><a href="#contact"> Contato </a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Seção principal (HERO BANNER princiapal) 
+     <main> indica o conteudo principal da pagina (só pode haver um)
+        id="home" é o alvo do link do logo-->
+    <main id="home" class="hero-section">
+      <div class="container hero-content">
+        <!-- Classes fade-in-up criam animações de entrada (definida no CSS) -->
+        <h1 class="typing"> Conheça a Designer </h1>
+        <p class="hero-text">
+          Sou estudante de Design Gráfico, apaixonada por criatividade,
+          comunicação visual e desenvolvimento de soluções que unem estética e
+          funcionalidade. Busco transformar ideias em projetos que transmitam
+          mensagens de forma clara, atraente e eficiente.
+        </p>
+
+        <!-- delay-1 e delay-2 fazem cada elemento aparecer em sequência -->
+        <a href="#sobre" class="btn btn-primary fade-in-up.delay-1"> </a>
+      </div>
+    </main>
+
+    <!-- section de projetos -->
+  <section id="sobre" class="carousel-section">
+
+    <div class="container">
+
+     <h2 class="section-title">
+      
+    <img src="./img/icon-pasta.png" alt="Ícone de pasta">
+    Projetos
+    <img src="./img/lapis.png" alt="Ícone de lápis">
+</h2>
+         <a href="#sobre" class="btn btn-primary fade-in-up.delay-1"> </a>
+
+    <input type="radio" name="slide" id="slide1" checked>
+<input type="radio" name="slide" id="slide2">
+<input type="radio" name="slide" id="slide3">
+
+<div class="carousel-wrapper">
+
+    <div class="carousel-slides">
+
+        <div class="carousel-item">
+            <img src="/img/perfil-usuario.png">
+            <h3>Perfil de Usuário</h3>
+            <p> O app desenvolvido é uma plataforma para pessoas que buscam uma vida saudável e ativa, unimos desde a alimentação saúdavel, atividade física, profissionais da saúde e eventos</p>
+        </div>
+
+        <div class="carousel-item">
+            <img src="/img/inicio-img.png">
+            <h3>Tela Inicial</h3>
+            <p>Interface desenvolvida com foco em usabilidade </p>
+        </div>
+
+        <div class="carousel-item">
+            <img src="./img/home-img.png">
+            
+            <h3>Home do App </h3>
+            <p> Organização visual e criação de componentes </p>
+        </div>
+
+    </div>
+
+
+    <div class="carousel-nav-dots">
+        <label for="slide1" class="carousel-dot"></label>
+        <label for="slide2" class="carousel-dot"></label>
+        <label for="slide3" class="carousel-dot"></label>
+    </div>
+
+</div>
+
+    </div> <!-- fechamento da div projetoss -->
+
+</section> <!-- fechamento da section de projetos -->
+
+<!-- Inicio da section de Formação  -->
+  <section id="formacao" class="education-section">
+
+    <div class="container">
+
+        <div class="education-content">
+
+            <!-- Formação Acadêmica -->
+            <div class="education-card">
+
+                <h3>Formação</h3>
+                <a href="#formacao" class="btn btn-primary fade-in-up.delay-1"> </a>
+
+                <p>
+                    Curso Superior em Design Gráfico e Digital
+                </p>
+                <p>
+                    Udemy - PRO FIGMA | UI DESIGN com Figma
+                </p>
+
+                <p>
+                    Senac - Desenvolvedor Front-End Mobile
+                </p>
+
+                <p>
+                    Senac - Desenvolvedor Web Front-End 1:
+                    HTML e CSS
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section> <!-- fechamento de formação -->
+     
+    <!-- Rodapé (footer)
+    id= 'contact' é o alvo do link "contato" no menu-->
+
+   " <footer id="contact" class="main-footer">
+      <div class="container footer-content">
+        <!-- inicio da div footer-content-->
+        <div class="contact-info">
+          <h3>Contato</h3>
+         <p>
+  Email:
+    meiryellenproenca@gmail.com
+  </a>
+</p>
+
+<p>
+  LinkedIn:
+  <a href="https://www.linkedin.com/in/meiryellen-proenca/"
+     target="_blank"
+     rel="noopener noreferrer">
+    linkedin.com/in/meiryellen-proenca
+  </a>
+</p>
+          <a href="#contact" class="btn btn-primary fade-in-up.delay-1"> </a>
+        </div>
+
+          <img src="./img/persona-roxa-rodape.png" alt="" />
+          
+
+
+        <div class="copyright">
+          <p>
+            &copy; 2026 Portifólio Meiryellen. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>"
+  </body>
+</html>
